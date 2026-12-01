@@ -7,7 +7,7 @@ Projeto Final da disciplina de Desenvolvimento Web (**dev-web-2026**): um portf�
 ## 🌐 Link do GitHub Pages
 
 🔗 **Acesse o site publicado:**  
-https://luis-xrm.github.io/dev-web-2026/Luis%20Eduardo/Projeto%20final/
+[https://luis-xrm.github.io/dev-web-2026/Luis%20Eduardo/Projeto%20final/](https://luis-xrm.github.io/Portifolio/)
 
 *(Este texto também pode ser utilizado diretamente como descrição do Pull Request de entrega.)*
 
